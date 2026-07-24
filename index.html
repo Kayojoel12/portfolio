@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAA KAYO Joël - Développeur Web & Mobile</title>
+    <!-- FontAwesome & Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">&lt;/&gt; <span>Kayo.dev</span></a>
+            <div class="nav-links">
+                <a href="#home" class="active">Accueil</a>
+                <a href="#about">À propos</a>
+                <a href="#skills">Compétences</a>
+                <a href="#projects">Projets</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#contact" class="btn-hire">Me Recruter <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <span class="badge-role">DÉVELOPPEUR WEB & MOBILE</span>
+                <h1>Salut, je suis <span class="highlight">SAA KAYO Joël</span></h1>
+                <h2>Je conçois des solutions logicielles sur mesure.</h2>
+                <p>Titulaire d'un BTS et d'une Licence en Génie Logiciel, je développe des applications web et mobiles performantes, sécurisées et adaptées à vos besoins.</p>
+                
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-primary">Voir mes projets <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="cv/Cv.pdf" download="CV_SAA_KAYO_Joel.pdf" class="btn-secondary">Télécharger CV <i class="fa-solid fa-download"></i></a>
+                </div>
+
+                <div class="tech-stack-icons">
+                    <p>TECHNOLOGIES UTILISÉES</p>
+                    <div class="icons-row">
+                        <i class="fa-brands fa-html5" title="HTML5"></i>
+                        <i class="fa-brands fa-css3-alt" title="CSS3"></i>
+                        <i class="fa-brands fa-js" title="JavaScript"></i>
+                        <i class="fa-brands fa-react" title="React"></i>
+                        <i class="fa-brands fa-node-js" title="Node.js"></i>
+                        <i class="fa-brands fa-laravel" title="Laravel"></i>
+                        <i class="fa-brands fa-python" title="Django"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="avatar-bg"></div>
+                <!-- Remplace par ta photo de profil -->
+                <img src="images/photo_2026-07-23_09-49-26.jpg" alt="SAA KAYO Joël" class="avatar-img">
+                
+                <!-- Code Snippet Floating Card -->
+                <div class="code-card">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-title">&lt;/&gt; Code</span>
+                    </div>
+                    <pre><code><span class="keyword">const</span> developer = {
+  name: <span class="string">"SAA KAYO Joël"</span>,
+  degree: <span class="string">"Licence Génie Logiciel"</span>,
+  skills: [<span class="string">"Laravel"</span>, <span class="string">"Django"</span>, <span class="string">"React"</span>, <span class="string">"Node"</span>],
+  passion: <span class="string">"Créer des logiciels d'impact"</span>
+};</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <span class="section-subtitle">À PROPOS DE MOI</span>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Passionné par la création de solutions digitales performantes</h2>
+                    <p>Ingénieur en Génie Logiciel, je combine une solide maîtrise théorique et pratique pour développer des applications métiers, des plateformes de gestion et des sites vitrines modernes.</p>
+                    <a href="#about" class="btn-outline">En savoir plus <i class="fa-solid fa-user"></i></a>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fa-solid fa-graduation-cap stat-icon"></i>
+                        <h3>BTS & Licence</h3>
+                        <p>Génie Logiciel</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-diagram-project stat-icon"></i>
+                        <h3>10+</h3>
+                        <p>Projets Réalisés</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-smile stat-icon"></i>
+                        <h3>100%</h3>
+                        <p>Satisfaction Clients</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-code stat-icon"></i>
+                        <h3>Full-Stack</h3>
+                        <p>Web & Mobile</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <span class="section-subtitle">MES COMPÉTENCES</span>
+            <h2 class="section-title">Technologies que je maîtrise</h2>
+
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fa-brands fa-laravel"></i> Laravel / PHP</span>
+                        <span class="percent">90%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fa-brands fa-python"></i> Django / Python</span>
+                        <span class="percent">85%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fa-brands fa-react"></i> React.js / Next.js</span>
+                        <span class="percent">85%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fa-brands fa-node-js"></i> Node.js / Express</span>
+                        <span class="percent">80%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fa-solid fa-database"></i> SQL / ORM / MongoDB</span>
+                        <span class="percent">88%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width: 88%;"></div></div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span><i class="fa-brands fa-bootstrap"></i> HTML5 / CSS3 / Bootstrap</span>
+                        <span class="percent">95%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <span class="section-subtitle">PROJETS RÉCENTS</span>
+            <h2 class="section-title">Aperçu de mes travaux</h2>
+
+            <div class="projects-grid">
+                
+                <!-- Projet 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/dasbordimage.png" alt="Stocks Master">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-num">01</span>
+                        <h3>Stocks Master</h3>
+                        <p>Application complète de gestion de stocks avec suivi des entrées/sorties et alertes en temps réel.</p>
+                        <div class="tags">
+                            <sppan>php</sppan> <span>SQL</span> <span>Bootstrap</span>
+                        </div>
+                        <a href="https://stocks-master-ywin.onrender.com/" class="btn-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/gestionEmployee.png" alt="Gestion des Revenus">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-num">02</span>
+                        <h3>Gestionnaire de Revenus</h3>
+                        <p>Plateforme sous Django permettant de calculer et suivre les revenus mensuels et dépenses avec graphiques.</p>
+                        <div class="tags">
+                            <span>Django</span> <span>ORM</span> <span>lucide</span>
+                        </div>
+                        <a href="https://gestionemployer-django-by-kayo.onrender.com" class="btn-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/clinique.png" alt="Clinique Vitrine">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-num">03</span>
+                        <h3>Site Vitrine Clinique</h3>
+                        <p>Site web professionnel pour clinique avec prise de rendez-vous en ligne et présentation des services.</p>
+                        <div class="tags">
+                            <span>html</span> <span>css</span> <span>js</span>
+                        </div>
+                        <a href="https://peaceful-concha-422999.netlify.app/" class="btn-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Projet 4 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/Capture d’écran du 2026-07-23 10-51-49.png" alt="Procédures Administratives">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-num">04</span>
+                        <h3>Gestion Procédures Admin</h3>
+                        <p>Application de numérisation, suivi et validation des dossiers administratifs.</p>
+                        <div class="tags">
+                            <span>html</span> <span>css</span> <span>js</span>
+                        </div>
+                        <a href="https://whimsical-yeot-af4378.netlify.app" class="btn-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Projet 5 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="images/portefolioPhotographe.png" alt="Portfolio Photographe">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-num">05</span>
+                        <h3>Portfolio Photographe</h3>
+                        <p>Site vitrine moderne pour photographe mettant en valeur ses galeries et prestations.</p>
+                        <div class="tags">
+                            <span>HTML5</span> <span>CSS3</span>
+                        </div>
+                        <a href="https://splendid-cucurucho-369dd1.netlify.app/" class="btn-link">Voir le projet <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-subtitle">TRAVAILLONS ENSEMBLE</span>
+                    <h2>Un projet en tête ?</h2>
+                    <p>Je suis disponible pour des opportunités en freelance ou contrat. Discutons de vos idées !</p>
+                    <a href="https://t.me/+237680360914?text=Bonjour%20Jo%C3%ABl%2C%20j%27ai%20vu%20votre%20portfolio%20et%20j%27aimerais%20discuter%20d%27un%20projet%20avec%20vous." class="btn-primary">Me Contacter <i class="fa-solid fa-paper-plane"></i></a>
+                </div>
+<div class="contact-links">
+                    <span class="section-subtitle">CONTACT & RÉSEAUX</span>
+                    <div class="social-icons">
+                        <a href="https://t.me/+237680360914?text=Bonjour%20Jo%C3%ABl%2C%20j%27ai%20vu%20votre%20portfolio%20et%20j%27aimerais%20discuter%20d%27un%20projet%20avec%20vous." class="btn-primary"> <i class="fa-solid fa-paper-plane"></i></a>
+                        <a href="https://github.com/Kayojoel12" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://gitlab.com" target="_blank" title="GitLab"><i class="fa-brands fa-gitlab"></i></a>
+                        <a href="https://www.linkedin.com/in/jo%C3%ABl-kayo-b3070a352?trk=contact-info" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/237680360914" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    <p class="phone-text"><i class="fa-solid fa-phone"></i> +237 680 360 914 </p>
+                    <p class="email-text"><i class="fa-regular fa-envelope"></i> joelkayo506@gmail.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 SAA KAYO Joël. Tous droits réservés.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
